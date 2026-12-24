@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073187710347",
+    "project_id": "cikopiku-roastery",
+    "storage_bucket": "cikopiku-roastery.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073187710347:android:0e63c5e207deab81153b8e",
+        "android_client_info": {
+          "package_name": "com.cikopiku.roastery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNyKFkd-04y8Kys6ZNa-6nvpDSROs5Fyk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
